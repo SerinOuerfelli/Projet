@@ -35,309 +35,51 @@
   <main class="container py-5">
     <div class="mb-4">
       <span class="hero-kicker">ROSTER // 1984</span>
-      <h1 class="h2 text-magenta">Singer Spotlights &amp; Live Sessions</h1>
+      <h1 class="h2 text-magenta">Artist Spotlights</h1>
       <p class="text-muted-retro">Meet the pop, hip-hop, electronic, rock, soul, and R&amp;B artists behind our pressings.</p>
     </div>
 
-    <!-- Singer Spotlight Cards -->
+    <!-- Artist Spotlight Cards -->
     <section class="mb-5" aria-labelledby="spotlight-heading">
       <h2 id="spotlight-heading" class="h4 text-cyan mb-4">Featured Artists</h2>
-      <div class="row g-4">
-
-        <!-- Adele -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/adele.jpg" alt="Adele" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Soul, Pop</span>
-                <span class="text-amber small font-display">London, UK</span>
-              </div>
-              <h3 class="card-title h5">Adele</h3>
-              <p class="text-muted-retro small mb-3">
-                Powerhouse vocalist whose analog-warmed ballads and 180g pressings fill every room with soul.
-              </p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/adele.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
+      <div class="row g-3 artist-grid">
+        <!-- Artist cards generated below -->
+        <div class="col-sm-6 col-lg-3 artist-card-slot">
+          <article class="artist-flip"><div class="artist-flipper">
+            <div class="artist-face artist-front card-retro"><img src="assets/adele.jpg" alt="Adele" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Soul, Pop</span><h3 class="card-title h5">Adele</h3><p class="text-muted-retro small">British powerhouse vocalist celebrated for her soulful, piano-driven ballads and deeply personal storytelling around love and heartbreak.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div>
+            <div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // ADELE</span><h3 class="h5 text-cyan">Adele</h3><ol class="top-songs"><li>Someone Like You</li><li>Easy On Me</li><li>Rolling in the Deep</li><li>Set Fire to the Rain</li><li>Hello</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div>
+          </div></article>
         </div>
 
-        <!-- Arctic Monkeys -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/arcticmonkeys.jpg" alt="Arctic Monkeys" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Indie Rock, Alternative Rock</span>
-                <span class="text-amber small font-display">Sheffield, UK</span>
-              </div>
-              <h3 class="card-title h5">Arctic Monkeys</h3>
-              <p class="text-muted-retro small mb-3">
-                Sheffield guitar rock sharpened by witty songwriting, tight grooves, and dark modern edge.
-              </p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/arcticmonkeys.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/arcticmonkeys.jpg" alt="Arctic Monkeys" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Indie Rock, Alternative Rock</span><h3 class="card-title h5">Arctic Monkeys</h3><p class="text-muted-retro small">Sheffield-born indie rock band known for sharp, witty lyricism and an evolution from fast-paced garage rock to sleek, lounge-inspired alt-rock.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // ARCTIC MONKEYS</span><h3 class="h5 text-cyan">Arctic Monkeys</h3><ol class="top-songs"><li>Do I Wanna Know?</li><li>505</li><li>I Wanna Be Yours</li><li>Why'd You Only Call Me When You're High?</li><li>Fluorescent Adolescent</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Beyonce -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/beyonce.jpeg" alt="Beyonce" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">R&amp;B, Pop</span>
-                <span class="text-amber small font-display">Houston, US</span>
-              </div>
-              <h3 class="card-title h5">Beyonc&eacute;</h3>
-              <p class="text-muted-retro small mb-3">
-                Powerhouse vocals, precise choreography, and genre-blending records with a commanding stage presence.
-              </p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/beyonce.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/beyonce.jpeg" alt="Beyonce" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">R&amp;B, Pop</span><h3 class="card-title h5">Beyonc&eacute;</h3><p class="text-muted-retro small">Genre-spanning cultural icon renowned for commanding vocals, high-energy choreography, and boundary-pushing concept albums.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // BEYONCE</span><h3 class="h5 text-cyan">Beyonc&eacute;</h3><ol class="top-songs"><li>Crazy in Love</li><li>Halo</li><li>Single Ladies</li><li>Irreplaceable</li><li>TEXAS HOLD 'EM</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Billie Eilish -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/billieeilish.jpeg" alt="Billie Eilish" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Alternative Pop, Electropop</span>
-                <span class="text-amber small font-display">Los Angeles, US</span>
-              </div>
-              <h3 class="card-title h5">Billie Eilish</h3>
-              <p class="text-muted-retro small mb-3">Whispered vocals and immersive electronic production meet dark, intimate pop.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/billieeilish.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/billieeilish.jpeg" alt="Billie Eilish" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Alternative Pop, Electropop</span><h3 class="card-title h5">Billie Eilish</h3><p class="text-muted-retro small">Alt-pop trailblazer famous for hushed, intimate vocals and dark, bass-heavy minimalist production with Finneas.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // BILLIE EILISH</span><h3 class="h5 text-cyan">Billie Eilish</h3><ol class="top-songs"><li>BIRDS OF A FEATHER</li><li>lovely</li><li>bad guy</li><li>when the party's over</li><li>WILDFLOWER</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Chase Atlantic -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/chaseatlantic.jpeg" alt="Chase Atlantic" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Alternative R&amp;B, Dark Pop, Pop-Rock</span>
-                <span class="text-amber small font-display">Cairns, Australia</span>
-              </div>
-              <h3 class="card-title h5">Chase Atlantic</h3>
-              <p class="text-muted-retro small mb-3">Atmospheric R&amp;B and rock textures built around nocturnal hooks and heavy bass.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/chaseatlantic.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/chaseatlantic.jpeg" alt="Chase Atlantic" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Alternative R&amp;B, Dark Pop</span><h3 class="card-title h5">Chase Atlantic</h3><p class="text-muted-retro small">Australian trio blending moody alternative R&amp;B, dark pop, and rock with nocturnal production and saxophone accents.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // CHASE ATLANTIC</span><h3 class="h5 text-cyan">Chase Atlantic</h3><ol class="top-songs"><li>Swim</li><li>Friends</li><li>Into It</li><li>Slow Down</li><li>Consume</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Childish Gambino -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/childishgambino.jpeg" alt="Childish Gambino" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Hip-Hop, Funk, Soul, R&amp;B</span>
-                <span class="text-amber small font-display">Atlanta, US</span>
-              </div>
-              <h3 class="card-title h5">Childish Gambino</h3>
-              <p class="text-muted-retro small mb-3">Hip-hop, funk, psychedelia, soul, and R&amp;B shaped into adventurous concept records.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/childishgambino.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/childishgambino.jpeg" alt="Childish Gambino" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Hip-Hop, Funk, Soul</span><h3 class="card-title h5">Childish Gambino</h3><p class="text-muted-retro small">Donald Glover shifts from introspective hip-hop to psychedelic 1970s-inspired funk and soul.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // CHILDISH GAMBINO</span><h3 class="h5 text-cyan">Childish Gambino</h3><ol class="top-songs"><li>Redbone</li><li>3005</li><li>Les</li><li>Heartbeat</li><li>This Is America</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Fred again.. -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/fredagain.jpeg" alt="Fred again.." class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Electronic, UK Garage, House</span>
-                <span class="text-amber small font-display">London, UK</span>
-              </div>
-              <h3 class="card-title h5">Fred again..</h3>
-              <p class="text-muted-retro small mb-3">Spontaneous samples and intimate voice notes become euphoric electronic club music.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/fredagain.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/fredagain.jpeg" alt="Fred again.." class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Electronic, UK Garage, House</span><h3 class="card-title h5">Fred again..</h3><p class="text-muted-retro small">British producer known for emotional garage and house tracks built from voice notes, crowd recordings, and raw samples.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // FRED AGAIN..</span><h3 class="h5 text-cyan">Fred again..</h3><ol class="top-songs"><li>Delilah</li><li>Marea</li><li>Danielle</li><li>leavemealone</li><li>Turn On The Lights again..</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Kanye West -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/kanyewest.jpeg" alt="Kanye West" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Hip-Hop, Rap</span>
-                <span class="text-amber small font-display">Chicago, US</span>
-              </div>
-              <h3 class="card-title h5">Kanye West</h3>
-              <p class="text-muted-retro small mb-3">Influential rap production, ambitious sample work, and boundary-pushing albums.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/kanyewest.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/kanyewest.jpeg" alt="Kanye West" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Hip-Hop, Rap</span><h3 class="card-title h5">Kanye West</h3><p class="text-muted-retro small">Influential producer and rapper whose discography reinvents rap through soul-sampling, orchestration, and minimalist electronics.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // KANYE WEST</span><h3 class="h5 text-cyan">Kanye West</h3><ol class="top-songs"><li>Runaway</li><li>Stronger</li><li>Flashing Lights</li><li>Heartless</li><li>N***** in Paris</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Kendrick Lamar -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/kendrick.jpeg" alt="Kendrick Lamar" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Hip-Hop, Conscious Rap</span>
-                <span class="text-amber small font-display">Compton, US</span>
-              </div>
-              <h3 class="card-title h5">Kendrick Lamar</h3>
-              <p class="text-muted-retro small mb-3">Pulitzer-winning lyricism, jazz-infused production, and powerful storytelling on wax.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/kendrick.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/kendrick.jpeg" alt="Kendrick Lamar" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Hip-Hop, Conscious Rap</span><h3 class="card-title h5">Kendrick Lamar</h3><p class="text-muted-retro small">Pulitzer Prize-winning Compton lyricist revered for intricate storytelling, jazz-infused production, and socially conscious hip-hop.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // KENDRICK LAMAR</span><h3 class="h5 text-cyan">Kendrick Lamar</h3><ol class="top-songs"><li>HUMBLE.</li><li>Not Like Us</li><li>All The Stars</li><li>Money Trees</li><li>LOVE.</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Lady Gaga -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/ladygaga.jpeg" alt="Lady Gaga" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Pop, Dance-Pop</span>
-                <span class="text-amber small font-display">New York, US</span>
-              </div>
-              <h3 class="card-title h5">Lady Gaga</h3>
-              <p class="text-muted-retro small mb-3">Theatrical pop, dance-floor electronics, and powerhouse vocals across dramatic eras.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/ladygaga.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/ladygaga.jpeg" alt="Lady Gaga" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Pop, Dance-Pop</span><h3 class="card-title h5">Lady Gaga</h3><p class="text-muted-retro small">Theatrical pop visionary celebrated for avant-garde fashion, soaring vocals, and infectious electropop and dance anthems.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // LADY GAGA</span><h3 class="h5 text-cyan">Lady Gaga</h3><ol class="top-songs"><li>Bad Romance</li><li>Poker Face</li><li>Shallow</li><li>Just Dance</li><li>Die With A Smile</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Lana Del Rey -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/lanadelrey.jpeg" alt="Lana Del Rey" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Baroque Pop, Dream Pop, Alternative</span>
-                <span class="text-amber small font-display">New York, US</span>
-              </div>
-              <h3 class="card-title h5">Lana Del Rey</h3>
-              <p class="text-muted-retro small mb-3">Cinematic ballads, vintage American imagery, and lush dream-pop arrangements.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/lanadelrey.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/lanadelrey.jpeg" alt="Lana Del Rey" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Baroque Pop, Dream Pop</span><h3 class="card-title h5">Lana Del Rey</h3><p class="text-muted-retro small">Cinematic singer-songwriter whose dreamy, vintage Americana aesthetic and melancholic baroque pop evoke classic Hollywood.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // LANA DEL REY</span><h3 class="h5 text-cyan">Lana Del Rey</h3><ol class="top-songs"><li>Summertime Sadness</li><li>Young and Beautiful</li><li>Video Games</li><li>West Coast</li><li>Say Yes To Heaven</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Rihanna -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/rihanna.jpeg" alt="Rihanna" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Pop, R&amp;B</span>
-                <span class="text-amber small font-display">Barbados</span>
-              </div>
-              <h3 class="card-title h5">Rihanna</h3>
-              <p class="text-muted-retro small mb-3">Chart-leading pop and R&amp;B blends with Caribbean rhythms and fearless reinvention.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/rihanna.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/rihanna.jpeg" alt="Rihanna" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Pop, R&amp;B</span><h3 class="card-title h5">Rihanna</h3><p class="text-muted-retro small">Barbadian global icon whose unmistakable voice and fearless style powered hits across pop, R&amp;B, dancehall, and hip-hop.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // RIHANNA</span><h3 class="h5 text-cyan">Rihanna</h3><ol class="top-songs"><li>Umbrella</li><li>We Found Love</li><li>Diamonds</li><li>Love On The Brain</li><li>Work</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- Tame Impala -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/tameimpala.jpeg" alt="Tame Impala" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Psychedelic Pop, Psychedelic Rock</span>
-                <span class="text-amber small font-display">Perth, Australia</span>
-              </div>
-              <h3 class="card-title h5">Tame Impala</h3>
-              <p class="text-muted-retro small mb-3">Psychedelic guitars, synth textures, and expansive rhythm loops in a modern dreamscape.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/tameimpala.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/tameimpala.jpeg" alt="Tame Impala" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Psychedelic Pop, Rock</span><h3 class="card-title h5">Tame Impala</h3><p class="text-muted-retro small">Kevin Parker's project pairs lush, swirling synth textures with hypnotic psychedelic disco-rock grooves.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // TAME IMPALA</span><h3 class="h5 text-cyan">Tame Impala</h3><ol class="top-songs"><li>The Less I Know The Better</li><li>Borderline</li><li>Let It Happen</li><li>New Person, Same Old Mistakes</li><li>Eventually</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- The Blaze -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/theblaze.jpeg" alt="The Blaze" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Electronic, French House, Downtempo</span>
-                <span class="text-amber small font-display">Paris, France</span>
-              </div>
-              <h3 class="card-title h5">The Blaze</h3>
-              <p class="text-muted-retro small mb-3">Emotional French electronic music with cinematic visuals and deep, warm rhythms.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/theblaze.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/theblaze.jpeg" alt="The Blaze" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Electronic, French House</span><h3 class="card-title h5">The Blaze</h3><p class="text-muted-retro small">French electronic duo famed for warm, cinematic house music and deeply human, visually driven storytelling.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // THE BLAZE</span><h3 class="h5 text-cyan">The Blaze</h3><ol class="top-songs"><li>Territory</li><li>Virile</li><li>Heaven</li><li>Queens</li><li>Eyes</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- The Neighbourhood -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/theneighbourhood.jpeg" alt="The Neighbourhood" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Indie Pop, Alternative Rock</span>
-                <span class="text-amber small font-display">California, US</span>
-              </div>
-              <h3 class="card-title h5">The Neighbourhood</h3>
-              <p class="text-muted-retro small mb-3">Dark indie pop with alternative guitar colors, hip-hop influence, and monochrome style.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/theneighbourhood.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/theneighbourhood.jpeg" alt="The Neighbourhood" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Indie Pop, Alternative Rock</span><h3 class="card-title h5">The Neighbourhood</h3><p class="text-muted-retro small">California alternative band recognized for its monochrome aesthetic and blend of moody rock, hip-hop rhythms, and R&amp;B melodies.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // THE NEIGHBOURHOOD</span><h3 class="h5 text-cyan">The Neighbourhood</h3><ol class="top-songs"><li>Sweater Weather</li><li>Daddy Issues</li><li>Softcore</li><li>Reflections</li><li>You Get Me So High</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
 
-        <!-- The Weeknd -->
-        <div class="col-md-6 col-lg-4">
-          <article class="card card-retro overflow-hidden">
-            <img src="assets/theweeknd.jpeg" alt="The Weeknd" class="artist-photo">
-            <div class="card-body d-flex flex-column">
-              <div class="artist-meta mb-2">
-                <span class="genre-tag">Alternative R&amp;B, Synth-Pop</span>
-                <span class="text-amber small font-display">Toronto, Canada</span>
-              </div>
-              <h3 class="card-title h5">The Weeknd</h3>
-              <p class="text-muted-retro small mb-3">Velvet R&amp;B vocals, neon synths, and cinematic pop driven by nocturnal energy.</p>
-              <audio controls class="retro-audio mt-auto" preload="none">
-                <source src="assets/theweeknd.mp3" type="audio/mpeg">
-              </audio>
-            </div>
-          </article>
-        </div>
-
+        <div class="col-sm-6 col-lg-3 artist-card-slot"><article class="artist-flip"><div class="artist-flipper"><div class="artist-face artist-front card-retro"><img src="assets/theweeknd.jpeg" alt="The Weeknd" class="artist-photo"><div class="card-body d-flex flex-column"><span class="genre-tag mb-2">Alternative R&amp;B, Synth-Pop</span><h3 class="card-title h5">The Weeknd</h3><p class="text-muted-retro small">Canadian singer-producer who evolved from dark alternative R&amp;B into retro-futuristic, 1980s synth-pop superstardom.</p><button class="btn btn-neon-cyan mt-auto artist-flip-button" type="button">Top 5 Songs</button></div></div><div class="artist-face artist-back card-retro"><span class="text-amber font-display small mb-2">TOP 5 // THE WEEKND</span><h3 class="h5 text-cyan">The Weeknd</h3><ol class="top-songs"><li>Blinding Lights</li><li>Starboy</li><li>The Hills</li><li>Save Your Tears</li><li>Die For You</li></ol><button class="btn btn-neon-magenta mt-auto artist-flip-button" type="button">Back</button></div></div></article></div>
       </div>
     </section>
 
@@ -350,7 +92,22 @@
     </div>
   </footer>
 
-  <!-- Bootstrap 5.3.3 Bundle JS (for Modals only) -->
+  <script>
+    document.querySelectorAll('.artist-flip').forEach((card) => {
+      const buttons = card.querySelectorAll('.artist-flip-button');
+      buttons.forEach((button) => {
+        button.setAttribute('aria-pressed', 'false');
+        button.addEventListener('click', () => {
+          const isFlipped = card.classList.toggle('is-flipped');
+          buttons.forEach((flipButton) => {
+            flipButton.setAttribute('aria-pressed', String(isFlipped));
+          });
+        });
+      });
+    });
+  </script>
+
+  <!-- Bootstrap 5.3.3 Bundle JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
