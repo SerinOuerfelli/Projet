@@ -1,0 +1,157 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3296 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 50 770 Tm
+(SUBZERO VINYL ? CAHIER DES CHARGES) Tj
+/F1 11 Tf
+1 0 0 1 50 746 Tm
+(Projet Web Statique : Boutique de Vinyles Retro Neon 80s) Tj
+/F1 10 Tf
+1 0 0 1 50 729 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 50 713 Tm
+(1. Presentation du Projet) Tj
+/F1 10 Tf
+1 0 0 1 50 694 Tm
+(Nom du projet : SUBZERO VINYL) Tj
+/F1 10 Tf
+1 0 0 1 50 678 Tm
+(Type : Site web statique multi-pages \(HTML5, CSS3, Bootstrap 5\)) Tj
+/F1 10 Tf
+1 0 0 1 50 662 Tm
+(Contrainte majeure : Zero JavaScript personnalise \(aucun fichier .js ni balise <script>\)) Tj
+/F1 10 Tf
+1 0 0 1 50 646 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 50 630 Tm
+(2. Architecture & Pages \(3 pages minimum\)) Tj
+/F1 10 Tf
+1 0 0 1 50 611 Tm
+(- index.html : Page d'accueil avec banniere Hero/Jumbotron neon, alerte) Tj
+/F1 10 Tf
+1 0 0 1 50 595 Tm
+(  edition limitee \(Alert\), carrousel de pressages \(Carousel\) et cartes) Tj
+/F1 10 Tf
+1 0 0 1 50 579 Tm
+(  vinyles avec lecteurs <audio controls> integres.) Tj
+/F1 10 Tf
+1 0 0 1 50 563 Tm
+(- catalog.html : Boutique complete avec filtres par genre en CSS pur) Tj
+/F1 10 Tf
+1 0 0 1 50 547 Tm
+(  \(All, Synthwave, City Pop, 80s Rock, Funk & Boogie\) via boutons radio) Tj
+/F1 10 Tf
+1 0 0 1 50 531 Tm
+(  et selecteurs CSS, cartes vinyles et fenetres modales \(Modal\) pour) Tj
+/F1 10 Tf
+1 0 0 1 50 515 Tm
+(  tracklists, infos de pressage et extraits audio.) Tj
+/F1 10 Tf
+1 0 0 1 50 499 Tm
+(- artists.html : Vitrine des artistes avec cartes spotlight, galerie) Tj
+/F1 10 Tf
+1 0 0 1 50 483 Tm
+(  photo haut contraste, clips video <video controls> et modales biographiques.) Tj
+/F1 10 Tf
+1 0 0 1 50 467 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 50 451 Tm
+(3. Composants Bootstrap Autorises) Tj
+/F1 10 Tf
+1 0 0 1 50 432 Tm
+(Utilisation stricte de Bootstrap 5 pour : Buttons, Carousel, Hero/Jumbotron,) Tj
+/F1 10 Tf
+1 0 0 1 50 416 Tm
+(Card, Alert, Modal et la grille responsive \(container, row, col-*\).) Tj
+/F1 10 Tf
+1 0 0 1 50 400 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 50 384 Tm
+(4. Charte Graphique & Palette Neon 80s \(:root\)) Tj
+/F1 10 Tf
+1 0 0 1 50 365 Tm
+(- Fond principal : #0D0E17 \(Deep Midnight Slate\)) Tj
+/F1 10 Tf
+1 0 0 1 50 349 Tm
+(- Surface / Cartes : #161829) Tj
+/F1 10 Tf
+1 0 0 1 50 333 Tm
+(- Accent principal : #FF2A85 \(Hot Magenta\)) Tj
+/F1 10 Tf
+1 0 0 1 50 317 Tm
+(- Accent secondaire : #00E5FF \(Electric Cyan\)) Tj
+/F1 10 Tf
+1 0 0 1 50 301 Tm
+(- Badge / Mise en avant : #FFB800 \(Arcade Amber\)) Tj
+/F1 10 Tf
+1 0 0 1 50 285 Tm
+(- Texte principal : #F4F6FB) Tj
+/F1 10 Tf
+1 0 0 1 50 269 Tm
+(- Typographie : Orbitron \(titres\) & Space Grotesk \(corps de texte\)) Tj
+/F1 10 Tf
+1 0 0 1 50 253 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 50 237 Tm
+(5. Details CSS3 & Medias Locaux \(assets/\)) Tj
+/F1 10 Tf
+1 0 0 1 50 218 Tm
+(- Disque vinyle dessine en CSS3 \(border-radius: 50%, gradients radiaux) Tj
+/F1 10 Tf
+1 0 0 1 50 202 Tm
+(  et coniques\) glissant hors de la pochette et tournant au survol \(:hover\).) Tj
+/F1 10 Tf
+1 0 0 1 50 186 Tm
+(- Bordures neon 2px, ombres decalees et lecteurs audio/video natifs styles.) Tj
+/F1 10 Tf
+1 0 0 1 50 170 Tm
+(- Utilisation des images \(.jpg/.jpeg\) et extraits \(.mp3\) du dossier assets/.) Tj
+/F1 10 Tf
+1 0 0 1 50 154 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 50 138 Tm
+(6. Structure des Fichiers) Tj
+/F1 10 Tf
+1 0 0 1 50 119 Tm
+(Projet/ -> index.html, catalog.html, artists.html, css/style.css, assets/) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3744
+%%EOF
