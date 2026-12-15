@@ -474,10 +474,11 @@ video.retro-video {
 
 /* Active pill styling */
 #filter-all:checked ~ .filter-pills label[for="filter-all"],
-#filter-synthwave:checked ~ .filter-pills label[for="filter-synthwave"],
-#filter-citypop:checked ~ .filter-pills label[for="filter-citypop"],
+#filter-pop:checked ~ .filter-pills label[for="filter-pop"],
+#filter-electronic:checked ~ .filter-pills label[for="filter-electronic"],
 #filter-rock:checked ~ .filter-pills label[for="filter-rock"],
-#filter-funk:checked ~ .filter-pills label[for="filter-funk"] {
+#filter-hiphop:checked ~ .filter-pills label[for="filter-hiphop"],
+#filter-soul:checked ~ .filter-pills label[for="filter-soul"] {
   background-color: var(--neon-magenta);
   border-color: var(--neon-magenta);
   color: var(--text-primary);
@@ -485,11 +486,27 @@ video.retro-video {
 }
 
 /* Hide non-matching cards when a specific category is selected */
-#filter-synthwave:checked ~ .catalog-grid .album-col:not([data-category="synthwave"]),
-#filter-citypop:checked ~ .catalog-grid .album-col:not([data-category="citypop"]),
+#filter-pop:checked ~ .catalog-grid .album-col:not([data-category="pop"]),
+#filter-electronic:checked ~ .catalog-grid .album-col:not([data-category="electronic"]),
 #filter-rock:checked ~ .catalog-grid .album-col:not([data-category="rock"]),
-#filter-funk:checked ~ .catalog-grid .album-col:not([data-category="funk"]) {
+#filter-hiphop:checked ~ .catalog-grid .album-col:not([data-category="hiphop"]),
+#filter-soul:checked ~ .catalog-grid .album-col:not([data-category="soul"]) {
   display: none;
+}
+
+@media (min-width: 992px) {
+  .catalog-grid > .album-col {
+    flex: 0 0 auto;
+    width: 25%;
+  }
+}
+
+.catalog-grid audio.retro-audio {
+  width: 1px;
+  height: 1px;
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
 }
 
 /* ==========================================================================
@@ -501,6 +518,14 @@ video.retro-video {
   object-fit: cover;
   border-bottom: var(--border-cyan);
   filter: contrast(1.18) saturate(1.25);
+}
+
+.artist-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  min-height: 52px;
 }
 
 .gallery-tile {

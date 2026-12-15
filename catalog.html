@@ -39,320 +39,79 @@
       <p class="text-muted-retro">Filter by genre using pure CSS3 — click any pressing for full tracklist &amp; audio preview.</p>
     </div>
 
-    <!-- Pure CSS Category Filter (Radio Inputs + Sibling Selectors, Zero JS) -->
+    <!-- Pure CSS Category Filter -->
     <div class="catalog-wrapper">
       <input type="radio" name="genre" id="filter-all" class="filter-radio" checked>
-      <input type="radio" name="genre" id="filter-synthwave" class="filter-radio">
-      <input type="radio" name="genre" id="filter-citypop" class="filter-radio">
+      <input type="radio" name="genre" id="filter-pop" class="filter-radio">
+      <input type="radio" name="genre" id="filter-electronic" class="filter-radio">
       <input type="radio" name="genre" id="filter-rock" class="filter-radio">
-      <input type="radio" name="genre" id="filter-funk" class="filter-radio">
+      <input type="radio" name="genre" id="filter-hiphop" class="filter-radio">
+      <input type="radio" name="genre" id="filter-soul" class="filter-radio">
 
       <div class="filter-pills" role="group" aria-label="Filter vinyl by genre">
         <label for="filter-all" class="filter-pill">All</label>
-        <label for="filter-synthwave" class="filter-pill">Synthwave</label>
-        <label for="filter-citypop" class="filter-pill">City Pop</label>
-        <label for="filter-rock" class="filter-pill">80s Rock</label>
-        <label for="filter-funk" class="filter-pill">Funk &amp; Boogie</label>
+        <label for="filter-pop" class="filter-pill">Pop / R&amp;B</label>
+        <label for="filter-electronic" class="filter-pill">Electronic</label>
+        <label for="filter-rock" class="filter-pill">Alternative / Rock</label>
+        <label for="filter-hiphop" class="filter-pill">Hip-Hop</label>
+        <label for="filter-soul" class="filter-pill">Soul / Funk</label>
       </div>
 
-      <!-- Vinyl Album Grid -->
       <div class="row g-4 catalog-grid">
-
-        <!-- Album 1: Synthwave -->
-        <div class="col-md-6 col-lg-4 album-col" data-category="synthwave">
-          <article class="card card-retro p-3">
-            <div class="vinyl-stage">
-              <img src="assets/weeknd.jpeg" alt="The Weeknd LP" class="vinyl-cover">
-              <div class="vinyl-disc" aria-hidden="true"></div>
-            </div>
-            <div class="card-body p-0 d-flex flex-column">
-              <div class="d-flex justify-content-between align-items-center mb-2">
-                <span class="genre-tag">Synthwave</span>
-                <span class="price-tag">$32.00</span>
-              </div>
-              <h2 class="card-title h5 mb-1">After Hours</h2>
-              <p class="text-muted-retro small mb-3">The Weeknd</p>
-              <button type="button" class="btn btn-neon-cyan mt-auto" data-bs-toggle="modal" data-bs-target="#modalAlbum1">
-                Tracklist &amp; Preview
-              </button>
-            </div>
-          </article>
-        </div>
-
-        <!-- Album 2: City Pop -->
-        <div class="col-md-6 col-lg-4 album-col" data-category="citypop">
-          <article class="card card-retro p-3">
-            <div class="vinyl-stage">
-              <img src="assets/tameimpala.jpeg" alt="Tame Impala LP" class="vinyl-cover">
-              <div class="vinyl-disc" aria-hidden="true"></div>
-            </div>
-            <div class="card-body p-0 d-flex flex-column">
-              <div class="d-flex justify-content-between align-items-center mb-2">
-                <span class="genre-tag">City Pop</span>
-                <span class="price-tag">$38.00</span>
-              </div>
-              <h2 class="card-title h5 mb-1">Currents</h2>
-              <p class="text-muted-retro small mb-3">Tame Impala</p>
-              <button type="button" class="btn btn-neon-cyan mt-auto" data-bs-toggle="modal" data-bs-target="#modalAlbum2">
-                Tracklist &amp; Preview
-              </button>
-            </div>
-          </article>
-        </div>
-
-        <!-- Album 3: 80s Rock -->
-        <div class="col-md-6 col-lg-4 album-col" data-category="rock">
-          <article class="card card-retro p-3">
-            <div class="vinyl-stage">
-              <img src="assets/articmonkeys.jpg" alt="Arctic Monkeys LP" class="vinyl-cover">
-              <div class="vinyl-disc" aria-hidden="true"></div>
-            </div>
-            <div class="card-body p-0 d-flex flex-column">
-              <div class="d-flex justify-content-between align-items-center mb-2">
-                <span class="genre-tag">80s Rock</span>
-                <span class="price-tag">$29.00</span>
-              </div>
-              <h2 class="card-title h5 mb-1">AM</h2>
-              <p class="text-muted-retro small mb-3">Arctic Monkeys</p>
-              <button type="button" class="btn btn-neon-cyan mt-auto" data-bs-toggle="modal" data-bs-target="#modalAlbum3">
-                Tracklist &amp; Preview
-              </button>
-            </div>
-          </article>
-        </div>
-
-        <!-- Album 4: Funk & Boogie -->
-        <div class="col-md-6 col-lg-4 album-col" data-category="funk">
-          <article class="card card-retro p-3">
-            <div class="vinyl-stage">
-              <img src="assets/childishgambino.jpeg" alt="Childish Gambino LP" class="vinyl-cover">
-              <div class="vinyl-disc" aria-hidden="true"></div>
-            </div>
-            <div class="card-body p-0 d-flex flex-column">
-              <div class="d-flex justify-content-between align-items-center mb-2">
-                <span class="genre-tag">Funk &amp; Boogie</span>
-                <span class="price-tag">$34.00</span>
-              </div>
-              <h2 class="card-title h5 mb-1">Awaken, My Love!</h2>
-              <p class="text-muted-retro small mb-3">Childish Gambino</p>
-              <button type="button" class="btn btn-neon-cyan mt-auto" data-bs-toggle="modal" data-bs-target="#modalAlbum4">
-                Tracklist &amp; Preview
-              </button>
-            </div>
-          </article>
-        </div>
-
-        <!-- Album 5: Synthwave -->
-        <div class="col-md-6 col-lg-4 album-col" data-category="synthwave">
-          <article class="card card-retro p-3">
-            <div class="vinyl-stage">
-              <img src="assets/fredagain.jpeg" alt="Fred Again LP" class="vinyl-cover">
-              <div class="vinyl-disc" aria-hidden="true"></div>
-            </div>
-            <div class="card-body p-0 d-flex flex-column">
-              <div class="d-flex justify-content-between align-items-center mb-2">
-                <span class="genre-tag">Synthwave</span>
-                <span class="price-tag">$35.00</span>
-              </div>
-              <h2 class="card-title h5 mb-1">Actual Life</h2>
-              <p class="text-muted-retro small mb-3">Fred Again..</p>
-              <button type="button" class="btn btn-neon-cyan mt-auto" data-bs-toggle="modal" data-bs-target="#modalAlbum5">
-                Tracklist &amp; Preview
-              </button>
-            </div>
-          </article>
-        </div>
-
-        <!-- Album 6: City Pop -->
-        <div class="col-md-6 col-lg-4 album-col" data-category="citypop">
-          <article class="card card-retro p-3">
-            <div class="vinyl-stage">
-              <img src="assets/lanadelrey.jpeg" alt="Lana Del Rey LP" class="vinyl-cover">
-              <div class="vinyl-disc" aria-hidden="true"></div>
-            </div>
-            <div class="card-body p-0 d-flex flex-column">
-              <div class="d-flex justify-content-between align-items-center mb-2">
-                <span class="genre-tag">City Pop</span>
-                <span class="price-tag">$40.00</span>
-              </div>
-              <h2 class="card-title h5 mb-1">Born To Die</h2>
-              <p class="text-muted-retro small mb-3">Lana Del Rey</p>
-              <button type="button" class="btn btn-neon-cyan mt-auto" data-bs-toggle="modal" data-bs-target="#modalAlbum6">
-                Tracklist &amp; Preview
-              </button>
-            </div>
-          </article>
-        </div>
-
+        <!-- 16 vinyl cards -->
+        <div class="col-md-6 col-lg-4 album-col" data-category="soul"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/adele.jpg" alt="Adele LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Soul, Pop</span><span class="price-tag">$36.00</span></div><h2 class="card-title h5 mb-1">21</h2><p class="text-muted-retro small mb-3">Adele</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/adele.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="rock"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/arcticmonkeys.jpg" alt="Arctic Monkeys LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Indie Rock, Alternative Rock</span><span class="price-tag">$29.00</span></div><h2 class="card-title h5 mb-1">AM</h2><p class="text-muted-retro small mb-3">Arctic Monkeys</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/arcticmonkeys.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="pop"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/beyonce.jpeg" alt="Beyonce LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">R&amp;B, Pop</span><span class="price-tag">$38.00</span></div><h2 class="card-title h5 mb-1">Renaissance</h2><p class="text-muted-retro small mb-3">Beyonc&eacute;</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/beyonce.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="pop"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/billieeilish.jpeg" alt="Billie Eilish LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Alternative Pop, Electropop</span><span class="price-tag">$34.00</span></div><h2 class="card-title h5 mb-1">Happier Than Ever</h2><p class="text-muted-retro small mb-3">Billie Eilish</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/billieeilish.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="pop"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/chaseatlantic.jpeg" alt="Chase Atlantic LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Alternative R&amp;B, Dark Pop, Pop-Rock</span><span class="price-tag">$33.00</span></div><h2 class="card-title h5 mb-1">Chase Atlantic</h2><p class="text-muted-retro small mb-3">Chase Atlantic</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/chaseatlantic.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="soul"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/childishgambino.jpeg" alt="Childish Gambino LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Hip-Hop, Funk, Soul, R&amp;B</span><span class="price-tag">$34.00</span></div><h2 class="card-title h5 mb-1">Awaken, My Love!</h2><p class="text-muted-retro small mb-3">Childish Gambino</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/childishgambino.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="electronic"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/fredagain.jpeg" alt="Fred Again LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Electronic, UK Garage, House</span><span class="price-tag">$35.00</span></div><h2 class="card-title h5 mb-1">Actual Life</h2><p class="text-muted-retro small mb-3">Fred Again..</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/fredagain.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="hiphop"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/kanyewest.jpeg" alt="Kanye West LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Hip-Hop, Rap</span><span class="price-tag">$37.00</span></div><h2 class="card-title h5 mb-1">Yeezus</h2><p class="text-muted-retro small mb-3">Kanye West</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/kanyewest.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="hiphop"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/kendrick.jpeg" alt="Kendrick Lamar LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Hip-Hop, Conscious Rap</span><span class="price-tag">$39.00</span></div><h2 class="card-title h5 mb-1">DAMN.</h2><p class="text-muted-retro small mb-3">Kendrick Lamar</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/kendrick.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="pop"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/ladygaga.jpeg" alt="Lady Gaga LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Pop, Dance-Pop</span><span class="price-tag">$31.00</span></div><h2 class="card-title h5 mb-1">The Fame Monster</h2><p class="text-muted-retro small mb-3">Lady Gaga</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/ladygaga.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="rock"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/lanadelrey.jpeg" alt="Lana Del Rey LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Baroque Pop, Dream Pop, Alternative</span><span class="price-tag">$40.00</span></div><h2 class="card-title h5 mb-1">Born To Die</h2><p class="text-muted-retro small mb-3">Lana Del Rey</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/lanadelrey.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="pop"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/rihanna.jpeg" alt="Rihanna LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Pop, R&amp;B</span><span class="price-tag">$36.00</span></div><h2 class="card-title h5 mb-1">ANTI</h2><p class="text-muted-retro small mb-3">Rihanna</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/rihanna.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="rock"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/tameimpala.jpeg" alt="Tame Impala LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Psychedelic Pop, Psychedelic Rock</span><span class="price-tag">$38.00</span></div><h2 class="card-title h5 mb-1">Currents</h2><p class="text-muted-retro small mb-3">Tame Impala</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/tameimpala.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="electronic"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/theblaze.jpeg" alt="The Blaze LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Electronic, French House, Downtempo</span><span class="price-tag">$35.00</span></div><h2 class="card-title h5 mb-1">Dancehall</h2><p class="text-muted-retro small mb-3">The Blaze</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/theblaze.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="rock"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/theneighbourhood.jpeg" alt="The Neighbourhood LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Indie Pop, Alternative Rock</span><span class="price-tag">$32.00</span></div><h2 class="card-title h5 mb-1">I Love You.</h2><p class="text-muted-retro small mb-3">The Neighbourhood</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/theneighbourhood.mp3" type="audio/mpeg"></audio></div></article></div>
+        <div class="col-md-6 col-lg-4 album-col" data-category="pop"><article class="card card-retro p-3"><div class="vinyl-stage"><img src="assets/theweeknd.jpeg" alt="The Weeknd LP" class="vinyl-cover"><div class="vinyl-disc" aria-hidden="true"></div></div><div class="card-body p-0 d-flex flex-column"><div class="album-meta mb-2"><span class="genre-tag">Alternative R&amp;B, Synth-Pop</span><span class="price-tag">$32.00</span></div><h2 class="card-title h5 mb-1">After Hours</h2><p class="text-muted-retro small mb-3">The Weeknd</p><audio controls class="retro-audio mt-auto" preload="none"><source src="assets/theweeknd.mp3" type="audio/mpeg"></audio></div></article></div>
       </div>
     </div>
   </main>
 
-  <!-- Bootstrap Modals: Tracklists, Pressing Info & Audio Clips -->
-  <div class="modal fade modal-retro" id="modalAlbum1" tabindex="-1" aria-labelledby="modalAlbum1Label" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h3 class="modal-title h5 text-magenta" id="modalAlbum1Label">Sunset Boulevard — Tracklist</h3>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <p class="small text-cyan mb-2">Pressing Info: 180g Translucent Magenta Vinyl &bull; 33 RPM &bull; Gatefold</p>
-          <ol class="mb-3">
-            <li>Pacific Coast Highway (04:12)</li>
-            <li>Neon Tailights (03:48)</li>
-            <li>VHS Dreams (05:01)</li>
-            <li>Midnight Arcade (04:25)</li>
-          </ol>
-          <audio controls class="retro-audio" preload="none">
-            <source src="assets/theweeknd.mp3" type="audio/mpeg">
-          </audio>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-neon-magenta" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal fade modal-retro" id="modalAlbum2" tabindex="-1" aria-labelledby="modalAlbum2Label" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h3 class="modal-title h5 text-magenta" id="modalAlbum2Label">Shibuya Neon 1984 — Tracklist</h3>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <p class="small text-cyan mb-2">Pressing Info: Japanese Import with OBI Strip &bull; 180g Clear Cyan</p>
-          <ol class="mb-3">
-            <li>Rain on Ginza (04:30)</li>
-            <li>Plastic Love Affair (05:14)</li>
-            <li>Midnight Express 84 (03:55)</li>
-            <li>Starlight Rooftop (04:40)</li>
-          </ol>
-          <audio controls class="retro-audio" preload="none">
-            <source src="assets/tamaimpala.mp3" type="audio/mpeg">
-          </audio>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-neon-magenta" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal fade modal-retro" id="modalAlbum3" tabindex="-1" aria-labelledby="modalAlbum3Label" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h3 class="modal-title h5 text-magenta" id="modalAlbum3Label">Arcade Thunder — Tracklist</h3>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <p class="small text-cyan mb-2">Pressing Info: Classic Black 180g Audiophile Pressing &bull; 33 RPM</p>
-          <ol class="mb-3">
-            <li>High Score Hero (03:42)</li>
-            <li>Electric Guitar Solo '84 (04:19)</li>
-            <li>Laser Arena (04:05)</li>
-            <li>Final Boss (05:30)</li>
-          </ol>
-          <audio controls class="retro-audio" preload="none">
-            <source src="assets/articmonkeys.mp3" type="audio/mpeg">
-          </audio>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-neon-magenta" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal fade modal-retro" id="modalAlbum4" tabindex="-1" aria-labelledby="modalAlbum4Label" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h3 class="modal-title h5 text-magenta" id="modalAlbum4Label">Electric Avenue — Tracklist</h3>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <p class="small text-cyan mb-2">Pressing Info: Double LP 45 RPM Club Cut &bull; Amber Splatter</p>
-          <ol class="mb-3">
-            <li>Roller Rink Boogie (05:10)</li>
-            <li>Slap Bass Fever (04:45)</li>
-            <li>Mirrorball Nights (06:02)</li>
-            <li>Neon Funkadelic (04:55)</li>
-          </ol>
-          <audio controls class="retro-audio" preload="none">
-            <source src="assets/childishgambino.mp3" type="audio/mpeg">
-          </audio>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-neon-magenta" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal fade modal-retro" id="modalAlbum5" tabindex="-1" aria-labelledby="modalAlbum5Label" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h3 class="modal-title h5 text-magenta" id="modalAlbum5Label">Midnight Drive — Tracklist</h3>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <p class="small text-cyan mb-2">Pressing Info: 180g Neon Cyan Splatter &bull; Limited 500 Copies</p>
-          <ol class="mb-3">
-            <li>Turbocharger (04:08)</li>
-            <li>Outrun the Dawn (04:50)</li>
-            <li>Chrome Horizon (03:59)</li>
-            <li>Nightcall Echoes (05:12)</li>
-          </ol>
-          <audio controls class="retro-audio" preload="none">
-            <source src="assets/fredagain.mp3" type="audio/mpeg">
-          </audio>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-neon-magenta" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal fade modal-retro" id="modalAlbum6" tabindex="-1" aria-labelledby="modalAlbum6Label" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h3 class="modal-title h5 text-magenta" id="modalAlbum6Label">Tokyo Bay Breeze — Tracklist</h3>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <p class="small text-cyan mb-2">Pressing Info: Japanese Import &bull; Remastered Half-Speed Master</p>
-          <ol class="mb-3">
-            <li>Harbor Lights (04:22)</li>
-            <li>Summer Cassette (03:50)</li>
-            <li>Rainbow Bridge 1984 (04:36)</li>
-            <li>Midnight Cocktail (05:04)</li>
-          </ol>
-          <audio controls class="retro-audio" preload="none">
-            <source src="assets/lanadelrey.mp3" type="audio/mpeg">
-          </audio>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-neon-magenta" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <footer class="site-footer text-center">
     <div class="container">
       <p class="mb-1 font-display text-cyan">NEON GROOVE // 1984</p>
-      <p class="mb-0">Pure HTML5, CSS3 &amp; Bootstrap 5 &mdash; Zero Custom JavaScript.</p>
+      <p class="mb-0">Pure HTML5, CSS3 &amp; Bootstrap 5 &mdash; 16 handpicked vinyl pressings.</p>
     </div>
   </footer>
 
-  <!-- Bootstrap 5.3.3 Bundle JS (for Modals only) -->
+  <script>
+    document.querySelectorAll('.catalog-grid .album-col').forEach((card) => {
+      const audio = card.querySelector('audio');
+      if (!audio) return;
+
+      audio.removeAttribute('controls');
+
+      card.addEventListener('mouseenter', () => {
+        document.querySelectorAll('.catalog-grid audio').forEach((otherAudio) => {
+          if (otherAudio !== audio) {
+            otherAudio.pause();
+            otherAudio.currentTime = 0;
+          }
+        });
+
+        audio.play().catch(() => {});
+      });
+
+      card.addEventListener('mouseleave', () => {
+        audio.pause();
+        audio.currentTime = 0;
+      });
+    });
+  </script>
+
+  <!-- Bootstrap 5.3.3 Bundle JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
