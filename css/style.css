@@ -850,11 +850,11 @@ video.retro-video {
 }
 
 /* Hide non-matching cards when a specific category is selected */
-#filter-pop:checked ~ .catalog-grid .album-col:not([data-category="pop"]),
-#filter-electronic:checked ~ .catalog-grid .album-col:not([data-category="electronic"]),
-#filter-rock:checked ~ .catalog-grid .album-col:not([data-category="rock"]),
-#filter-hiphop:checked ~ .catalog-grid .album-col:not([data-category="hiphop"]),
-#filter-soul:checked ~ .catalog-grid .album-col:not([data-category="soul"]) {
+#filter-pop:checked ~ .catalog-grid .album-col:not(.category-pop),
+#filter-electronic:checked ~ .catalog-grid .album-col:not(.category-electronic),
+#filter-rock:checked ~ .catalog-grid .album-col:not(.category-rock),
+#filter-hiphop:checked ~ .catalog-grid .album-col:not(.category-hiphop),
+#filter-soul:checked ~ .catalog-grid .album-col:not(.category-soul) {
   display: none;
 }
 
