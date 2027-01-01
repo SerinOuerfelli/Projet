@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Outer vinyl disc -->
+  <circle cx="100" cy="100" r="98" fill="#0D0E17" stroke="#00E5FF" stroke-width="2" />
+
+  <!-- Concentric vinyl grooves -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#1E2136" stroke-width="1.5" />
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#161829" stroke-width="2" />
+  <circle cx="100" cy="100" r="74" fill="none" stroke="#1E2136" stroke-width="1.5" />
+  <circle cx="100" cy="100" r="66" fill="none" stroke="#161829" stroke-width="2" />
+  <circle cx="100" cy="100" r="58" fill="none" stroke="#1E2136" stroke-width="1.5" />
+  <circle cx="100" cy="100" r="50" fill="none" stroke="#161829" stroke-width="2" />
+  <circle cx="100" cy="100" r="42" fill="none" stroke="#1E2136" stroke-width="1.5" />
+
+  <!-- Subtle light reflection -->
+  <path d="M 100 10 A 90 90 0 0 1 178 55 L 130 82 A 35 35 0 0 0 100 65 Z" fill="#00E5FF" opacity="0.12" />
+  <path d="M 100 190 A 90 90 0 0 1 22 145 L 70 118 A 35 35 0 0 0 100 135 Z" fill="#FF2A85" opacity="0.12" />
+
+  <!-- Center label -->
+  <circle cx="100" cy="100" r="32" fill="#FF2A85" stroke="#FFB800" stroke-width="3" />
+  <circle cx="100" cy="100" r="22" fill="none" stroke="#0D0E17" stroke-width="1" opacity="0.5" />
+
+  <!-- Spindle hole -->
+  <circle cx="100" cy="100" r="7" fill="#0D0E17" stroke="#00E5FF" stroke-width="2" />
+</svg>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -57,8 +57,8 @@
       <div class="home-hero-art">
         <div class="hero-orbit hero-orbit-one"></div>
         <div class="hero-orbit hero-orbit-two"></div>
-        <div class="hero-vinyl-disc"><span></span></div>
-        <img src="assets/theweeknd.jpeg" alt="After Hours album artwork by The Weeknd" class="hero-record-cover">
+        <img src="assets/vinyl-disc.svg" class="hero-vinyl-disc">
+        <img src="assets/theweeknd.jpeg" class="hero-record-cover">
         <div class="hero-art-label"><span class="hero-art-kicker">NOW SPINNING</span><strong>AFTER HOURS</strong><span>THE WEEKND</span></div>
       </div>
     </section>
@@ -69,10 +69,10 @@
         <a href="catalog.html" class="text-cyan">Browse all records <span>&rarr;</span></a>
       </div>
       <div class="row g-3 sound-grid">
-        <div class="col-6 col-lg-3"><a class="sound-tile sound-pop" href="catalog.html"><span class="sound-index">01 / THE HOOK</span><strong>Pop &amp; R&amp;B</strong><span>Big feelings. Bigger choruses.</span><span class="sound-arrow">&nearr;</span></a></div>
-        <div class="col-6 col-lg-3"><a class="sound-tile sound-electronic" href="catalog.html"><span class="sound-index">02 / AFTER DARK</span><strong>Electronic</strong><span>For the long way home.</span><span class="sound-arrow">&nearr;</span></a></div>
-        <div class="col-6 col-lg-3"><a class="sound-tile sound-rock" href="catalog.html"><span class="sound-index">03 / TURN IT UP</span><strong>Alt &amp; Rock</strong><span>Guitars with something to say.</span><span class="sound-arrow">&nearr;</span></a></div>
-        <div class="col-6 col-lg-3"><a class="sound-tile sound-hiphop" href="catalog.html"><span class="sound-index">04 / IN THE POCKET</span><strong>Hip-Hop &amp; Soul</strong><span>Rhythm you can feel.</span><span class="sound-arrow">&nearr;</span></a></div>
+        <div class="col-6 col-lg-3"><div class="sound-tile sound-pop"><span class="sound-index">01 / THE HOOK</span><strong>Pop &amp; R&amp;B</strong><span>Big feelings. Bigger choruses.</span></div></div>
+        <div class="col-6 col-lg-3"><div class="sound-tile sound-electronic"><span class="sound-index">02 / AFTER DARK</span><strong>Electronic</strong><span>For the long way home.</span></span></div></div>
+        <div class="col-6 col-lg-3"><div class="sound-tile sound-rock"><span class="sound-index">03 / TURN IT UP</span><strong>Alt &amp; Rock</strong><span>Guitars with something to say.</span></span></div></div>
+        <div class="col-6 col-lg-3"><div class="sound-tile sound-hiphop"><span class="sound-index">04 / IN THE POCKET</span><strong>Hip-Hop &amp; Soul</strong><span>Rhythm you can feel.</span></span></div></div>
       </div>
     </section>
 
@@ -90,34 +90,31 @@
 
         <div class="home-carousel-window">
           <article class="home-carousel-slide home-slide-one">
-            <img src="assets/billieeilish.jpeg" alt="Billie Eilish — Happier Than Ever Vinyl">
+            <img src="assets/billieeilish.jpeg">
             <div class="carousel-caption">
               <h3 class="h5 text-magenta">Happier Than Ever — Billie Eilish</h3>
               <p class="mb-0">Alternative Pop &bull; Electropop</p>
             </div>
-            <div class="home-carousel-arrows"><label for="featured-slide-3">&larr; Previous</label><label for="featured-slide-2">Next &rarr;</label></div>
           </article>
           <article class="home-carousel-slide home-slide-two">
-            <img src="assets/childishgambino.jpeg" alt="Childish Gambino — Awaken, My Love! Vinyl">
+            <img src="assets/childishgambino.jpeg">
             <div class="carousel-caption">
               <h3 class="h5 text-cyan">Awaken, My Love! — Childish Gambino</h3>
               <p class="mb-0">Psychedelic Funk &bull; Soul &amp; Hip-Hop</p>
             </div>
-            <div class="home-carousel-arrows"><label for="featured-slide-1">&larr; Previous</label><label for="featured-slide-3">Next &rarr;</label></div>
           </article>
           <article class="home-carousel-slide home-slide-three">
-            <img src="assets/fredagain.jpeg" alt="Fred again.. — Actual Life Vinyl">
+            <img src="assets/fredagain.jpeg">
             <div class="carousel-caption">
               <h3 class="h5 text-amber">Actual Life — Fred again..</h3>
               <p class="mb-0">Electronic &bull; UK Garage &amp; House</p>
             </div>
-            <div class="home-carousel-arrows"><label for="featured-slide-2">&larr; Previous</label><label for="featured-slide-1">Next &rarr;</label></div>
           </article>
         </div>
         <div class="home-carousel-indicators">
-          <label for="featured-slide-1">01</label>
-          <label for="featured-slide-2">02</label>
-          <label for="featured-slide-3">03</label>
+          <label for="featured-slide-1">-</label>
+          <label for="featured-slide-2">-</label>
+          <label for="featured-slide-3">-</label>
         </div>
       </div>
     </section>
@@ -134,17 +131,16 @@
         <div class="col-md-6 col-lg-4">
           <article class="card card-retro p-3">
             <div class="vinyl-stage">
-              <img src="assets/lanadelrey.jpeg" alt="Lana Del Rey LP Cover" class="vinyl-cover">
-              <div class="vinyl-disc"></div>
+              <img src="assets/lanadelrey.jpeg" class="vinyl-cover">
+              <img src="assets/vinyl-disc.svg" class="vinyl-disc">
             </div>
             <div class="card-body p-0 d-flex flex-column">
               <div class="album-meta mb-2">
                 <span class="genre-tag">Baroque Pop, Dream Pop</span>
                 
               </div>
-              <h3 class="card-title mb-1">Born To Die</h3>
-              <p class="text-muted-retro small mb-3">Lana Del Rey</p>
-              
+              <h3 class="card-title mb-1">Lana Del Rey</h3>
+             
             </div>
           </article>
         </div>
@@ -153,8 +149,8 @@
         <div class="col-md-6 col-lg-4">
           <article class="card card-retro p-3">
             <div class="vinyl-stage">
-              <img src="assets/chaseatlantic.jpeg" alt="Chase Atlantic LP Cover" class="vinyl-cover">
-              <div class="vinyl-disc"></div>
+              <img src="assets/chaseatlantic.jpeg" class="vinyl-cover">
+              <img src="assets/vinyl-disc.svg" class="vinyl-disc">
             </div>
             <div class="card-body p-0 d-flex flex-column">
               <div class="album-meta mb-2">
@@ -162,7 +158,7 @@
                 
               </div>
               <h3 class="card-title mb-1">Chase Atlantic</h3>
-              <p class="text-muted-retro small mb-3">Chase Atlantic</p>
+              
               
             </div>
           </article>
@@ -172,16 +168,15 @@
         <div class="col-md-6 col-lg-4">
           <article class="card card-retro p-3">
             <div class="vinyl-stage">
-              <img src="assets/theneighbourhood.jpeg" alt="The Neighbourhood LP Cover" class="vinyl-cover">
-              <div class="vinyl-disc"></div>
+              <img src="assets/theneighbourhood.jpeg" class="vinyl-cover">
+              <img src="assets/vinyl-disc.svg" class="vinyl-disc">
             </div>
             <div class="card-body p-0 d-flex flex-column">
               <div class="album-meta mb-2">
                 <span class="genre-tag">Indie Pop, Alternative Rock</span>
                
               </div>
-              <h3 class="card-title mb-1">I Love You.</h3>
-              <p class="text-muted-retro small mb-3">The Neighbourhood</p>
+              <h3 class="card-title mb-1">The Neighbourhood</h3>
               
             </div>
           </article>
